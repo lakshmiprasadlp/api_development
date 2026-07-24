@@ -1,0 +1,43 @@
+GET http://127.0.0.1:8000/api/courses/
+
+
+{
+    "username": "charan",
+    "password": "Charan@lp"
+}
+
+post http://127.0.0.1:8000/api/login/
+
+
+post GET
+http://127.0.0.1:8000/api/courses/
+
+{
+       
+        "course_name": "Data Science",
+        "course_code": "DS103",
+        "duration": 8,
+        "fees": "65000.00",
+        "description": "Python, Pandas, Machine Learning",
+        "created_at": "2026-07-24T06:05:16.729327Z"
+    }
+
+POST
+http://127.0.0.1:8000/api/students/
+
+{
+      
+        "first_name": "Charan",
+        "last_name": "G",
+        "email": "soetemp2300@gmail.com",
+        "phone": "9380205250",
+        "age": 77,
+        "gender": "Male",
+        "created_at": "2026-07-24T06:16:40.957903Z",
+        "updated_at": "2026-07-24T06:16:40.957903Z",
+        "course": 1
+    }
+
+
+
+

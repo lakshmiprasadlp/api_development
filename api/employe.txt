@@ -1,0 +1,42 @@
+
+
+{
+    "username": "charan",
+    "password": "Charan@lp"
+}
+
+
+http://127.0.0.1:8000/employee-api/departments/
+
+
+{
+    "department_name": "Human Resources",
+    "department_code": "HR101",
+    "location": "Bangalore"
+}
+
+http://127.0.0.1:8000/employee-api/employees/
+
+{
+    "employee_id": "EMP1001",
+    "first_name": "Rahul",
+    "last_name": "Sharma",
+    "email": "rahul.sharma@example.com",
+    "phone": "9876543210",
+    "gender": "Male",
+    "designation": "Software Engineer",
+    "salary": "65000.00",
+    "hire_date": "2026-07-24",
+    "department": 1
+}
+
+GET http://127.0.0.1:8000/employee-api/employees/1/
+PUT http://127.0.0.1:8000/employee-api/employees/1/
+
+GET /employee-api/departments/
+GET /employee-api/employees/
+GET /employee-api/employees/1/
+PUT /employee-api/employees/1/
+PATCH /employee-api/employees/1/
+DELETE /employee-api/employees/1/
+GET /employee-api/employees/search/?name=Rahul

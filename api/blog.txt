@@ -1,0 +1,56 @@
+http://127.0.0.1:8000/blog-api/blogs/
+
+http://127.0.0.1:8000/blog-api/blogs/?page=2
+
+http://127.0.0.1:8000/blog-api/blogs/?search=django
+
+http://127.0.0.1:8000/blog-api/comments/1/
+
+http://127.0.0.1:8000/blog-api/blogs/
+
+http://127.0.0.1:8000/blog-api/blogs/
+
+{
+    "blog_title": "Introduction to Django REST Framework",
+    "blog_body": "Django REST Framework simplifies building RESTful APIs with serializers, authentication, permissions, pagination, filtering, and viewsets."
+}
+
+http://127.0.0.1:8000/blog-api/comments/
+
+{
+    "blog": 1,
+    "comment": "Excellent explanation of DRF."
+}
+
+http://127.0.0.1:8000/blog-api/blogs/1/
+
+
+http://127.0.0.1:8000/blog-api/albums/
+
+{
+    "album_name": "Greatest Hits",
+    "artist": "Imagine Dragons"
+}
+
+http://127.0.0.1:8000/blog-api/tracks/
+
+
+{
+    "album": 1,
+    "order": 1,
+    "title": "Believer",
+    "duration": 204
+}
+
+http://127.0.0.1:8000/blog-api/albums/1/
+
+POST /blog-api/blogs/ (create blogs)
+GET /blog-api/blogs/ (verify pagination)
+POST /blog-api/comments/ (create comments)
+GET /blog-api/blogs/1/ (verify nested comments)
+POST /blog-api/albums/ (create albums)
+POST /blog-api/tracks/ (create tracks)
+GET /blog-api/albums/1/ (verify nested tracks)
+GET /blog-api/blogs/?search=django
+GET /blog-api/blogs/?ordering=blog_title
+GET /blog-api/blogs/?page=2

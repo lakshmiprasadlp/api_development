@@ -43,6 +43,8 @@ INSTALLED_APPS = [
 
     'students',
     'employees',
+    'blogs',
+    'django_filters',
 ]
 
 MIDDLEWARE = [
